@@ -1,8 +1,7 @@
 # 🌾 Smart Farming Crop Yield Dashboard
 
-<p align="center">
-  <img src="dashboard-preview.png" alt="Smart Farming Dashboard" width="1000">
-</p>
+![Uploading Screenshot (554).png…]()
+
 
 ---
 
