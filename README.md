@@ -1,94 +1,91 @@
-# 🌾 Smart Farming Crop Yield Dashboard (Tableau)
+# 🌾 Smart Farming Crop Yield Dashboard
+
+<p align="center">
+  <img src="dashboard-preview.png" alt="Smart Farming Dashboard" width="1000">
+</p>
+
+---
 
 ## 📌 Project Overview
-The **Smart Farming Crop Yield Dashboard** is an interactive Tableau project designed to analyze agricultural performance using data-driven insights. The dashboard integrates crop yield, vegetation health, irrigation efficiency, and environmental conditions to support smart farming decisions.
+The **Smart Farming Crop Yield Dashboard** is an interactive Tableau dashboard developed to analyze agricultural productivity using data-driven insights. It combines crop yield, vegetation health (NDVI), irrigation efficiency, and environmental conditions to support smart farming decisions.
 
-It helps stakeholders identify:
-- High-performing crops and regions
-- Efficient irrigation techniques
-- Environmental impact on productivity
-- Fertilizer effectiveness under sunlight conditions
+This project demonstrates how data visualization helps improve agricultural planning and optimize farming resources.
 
 ---
 
-## 🎯 Objectives
-- Monitor overall agricultural productivity
-- Compare crop performance across regions
-- Evaluate irrigation efficiency using NDVI index
-- Analyze soil moisture and humidity impact
-- Support precision farming strategies
+## 🎯 Project Objectives
+- Monitor overall crop productivity through KPI indicators
+- Compare crop performance across multiple regions
+- Evaluate irrigation effectiveness using NDVI index
+- Analyze environmental factors such as soil moisture and humidity
+- Study fertilizer effectiveness under varying sunlight conditions
 
 ---
 
-## 📊 Dashboard Features
+## 📊 Dashboard Insights
 
-### 1️⃣ KPI Summary Cards
-
-| KPI | Value |
-|-----|------|
-| Total Yield | **2,016K** |
-| Avg. NDVI Index | **0.60** |
-| Avg. Soil Moisture | **27%** |
-| Avg. Humidity | **65%** |
-
-These KPIs provide a quick overview of overall farm performance.
+### ✅ KPI Summary
+The dashboard provides a quick performance overview:
+- **Total Yield:** 2,016K
+- **Average NDVI Index:** 0.60
+- **Average Soil Moisture:** 27%
+- **Average Humidity:** 65%
 
 ---
 
-### 2️⃣ Irrigation Type vs Average NDVI Index
-- Compares irrigation methods: **Drip, Manual, Sprinkler, None**
-- Measures vegetation health using NDVI index
+### 💧 Irrigation Type vs NDVI Index
+Compares irrigation techniques (Drip, Manual, Sprinkler, None) to measure vegetation health.
 
-**Insight:** Drip irrigation shows higher NDVI values, indicating better crop health.
+**Key Insight:** Drip irrigation generally results in higher NDVI values, indicating healthier crop growth.
 
 ---
 
-### 3️⃣ Crop vs Region Performance (Heatmap)
-Regions analyzed:
+### 🌍 Crop vs Region Performance
+Heatmap visualization highlighting crop productivity across:
 - Central USA
 - East Africa
 - North India
 - South India
 - South USA
 
-**Insight:** Soybean and Maize perform strongly in South USA and South India.
+**Key Insight:** Soybean and Maize perform strongly in South USA and South India regions.
 
 ---
 
-### 4️⃣ Crop Type vs Humidity
-- Visualizes crop contribution under humidity conditions.
+### 🌦️ Crop Type vs Humidity
+Shows how humidity levels influence crop performance and production share.
 
-**Insight:** Soybean and Maize dominate production under higher humidity levels.
-
----
-
-### 5️⃣ Region vs Yield
-- Line comparison of crop yield across regions.
-
-**Insight:** East Africa and Central USA show stable yield performance.
+**Key Insight:** Soybean and Maize dominate production in higher humidity environments.
 
 ---
 
-### 6️⃣ Sunlight Hours vs Fertilizer Type
-Fertilizer comparison:
+### 📈 Region vs Yield
+Line chart comparing total yield trends across regions.
+
+**Key Insight:** East Africa and Central USA demonstrate stable and consistent yield performance.
+
+---
+
+### ☀️ Sunlight Hours vs Fertilizer Type
+Analyzes fertilizer effectiveness:
 - Organic
 - Inorganic
 - Mixed
 
-**Insight:** Mixed fertilizers provide balanced crop performance.
+**Key Insight:** Mixed fertilizers provide balanced performance across crops under varying sunlight exposure.
 
 ---
 
 ## 🛠️ Tools & Technologies
 - **Tableau Desktop Public Edition**
 - Data Visualization & Business Intelligence
-- Agricultural Analytics
+- Agricultural Data Analytics
 - NDVI-based Crop Health Analysis
 
 ---
 
-## 📂 Dataset Description
-Dataset includes:
+## 📂 Dataset Features
+The dataset includes:
 - Crop Type
 - Region
 - Yield Production
@@ -102,36 +99,36 @@ Dataset includes:
 ---
 
 ## 🚀 How to Use
-1. Download the `.twbx` file.
-2. Open using **Tableau Desktop/Public**.
+1. Download the `.twbx` file from this repository.
+2. Open using **Tableau Desktop / Tableau Public**.
 3. Navigate to **Dashboard 1**.
-4. Click visuals to interact and filter dynamically.
+4. Interact with visuals to explore insights dynamically.
 
 ---
 
 ## 📈 Business Value
-- Enables precision agriculture planning
-- Optimizes water and fertilizer usage
-- Supports regional crop strategy decisions
-- Improves yield monitoring
+- Supports precision agriculture decision-making
+- Optimizes irrigation and fertilizer planning
+- Identifies high-performing crops and regions
+- Enables data-driven farming strategies
 
 ---
 
 ## 🔮 Future Improvements
-- IoT sensor integration
-- Predictive yield modeling (Machine Learning)
+- Integration with IoT agricultural sensors
+- Predictive yield forecasting using Machine Learning
 - Weather data integration
-- Farmer-level drill-down analysis
+- Advanced drill-down analytics
 
 ---
 
 ## 👩‍💻 Author
 **Himani Bhatia**  
-Data Analytics | Smart Farming Visualization Project  
+Data Analytics | Tableau Developer  
 
-🔗 **LinkedIn:** https://www.linkedin.com/in/himani-bhatia18/
+🔗 LinkedIn: https://www.linkedin.com/in/himani-bhatia18/
 
 ---
 
 ## 📄 License
-This project is created for educational and analytical purposes using Tableau Public.
+This project is created for educational and portfolio purposes using Tableau Public.
