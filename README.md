@@ -1,6 +1,6 @@
 # 🌾 Smart Farming Crop Yield Dashboard
 
-![Uploading Screenshot (554).png…]()
+<img width="1920" height="1080" alt="Screenshot (554)" src="https://github.com/user-attachments/assets/adba739e-c48f-4e80-99ac-97f5f97c687a" />
 
 
 ---
